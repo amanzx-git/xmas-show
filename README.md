@@ -1,5 +1,7 @@
 # CognoSpace Christmas Show
 
+![Finished ESP32 build showing Christmas lettering on the left OLED and a tree with presents on the right](docs/final-result.png)
+
 Press **Play** and a sleigh travels across two tiny OLED screens. The six-second opening leads into portraits, team greetings and timed lyrics. An ESP32 draws the frames while your browser plays the music through its speakers.
 
 ![Desktop controller with falling snow, two trees and a sound delay slider](docs/desktop.png)
