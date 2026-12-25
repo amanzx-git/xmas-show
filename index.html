@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CognoSpace Christmas Show</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/style.css"></head>
+<body><canvas id="world"></canvas>
+<main>
+  <img src="/logo.jpg" alt="CognoSpace logo">
+  <h1>COGNOSPACE<br><span>CHRISTMAS SHOW</span></h1>
+  <p id="status">NOT CONNECTED</p>
+  <button id="connect">CONNECT</button>
+  <button id="play" disabled>&#9654; PLAY</button>
+  <button id="stop" disabled>&#9632; STOP</button>
+  <progress id="bar" value="0" max="1"></progress>
+  <label>SOUND DELAY <b id="ms">0</b> ms<input id="delay" type="range" min="-500" max="800" step="25" value="0"></label>
+</main>
+<script type="module" src="/src/main.js"></script></body></html>
